@@ -309,6 +309,7 @@ A curated list of tools for marketing, development, sales, and workflow automati
 *   [Slate](https://slatehq.com/): Automation platform for SEO, Web and Content Teams.
 *   [Slick Text](https://www.slicktext.com/): It simplifies SMS marketing with tools for audience growth, personalized messaging, automation, and in-depth analytics.
 *   [Soro](https://trysoro.com/): SEO Autopilot & Content Writer.
+*   [Sprites](https://www.sprites.ai/): AI marketing agent that runs your ads and SEO, with every change approved by you.
 *   [StoryChief](https://www.storychief.io/): An all-in-one content management platform that helps content teams collaborate and distribute content faster across multiple platforms.
 *   [Submagic](https://www.submagic.co/): It uses AI to generate captions, b-rolls, and smart edits for short-form videos, saving time and boosting social media reach.
 *   [Surfer](https://surferseo.com/): An AI-powered platform for SEO content optimization, research, auditing, and generating high-ranking articles.
