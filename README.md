@@ -376,6 +376,7 @@ A curated list of tools for marketing, development, sales, and workflow automati
 *   [Paste](https://pasteapp.io/paste-5): A collaborative clipboard manager with shared pinboards, improved performance, and enhanced productivity features for teams.
 *   [Perplexity AI](https://www.perplexity.ai/): An AI-powered search engine and answer assistant that delivers concise, sourced answers using real-time web data.
 *   [Pill Buddy](https://pillbuddy.app/): A medication tracker app with a friendly mascot that reminds you to take your pills on time with fun and privacy-first approach.
+*   [Plainsay](https://plainsay.app/): MIT-licensed Apple silicon macOS menu bar dictation app with on-device WhisperKit & NVIDIA Parakeet TDT v3 and optional AI polishing.
 *   [PodcastAdBlock](https://podcastadblock.app/): Remove ads from any podcast feed with AI.
 *   [Podlettr](https://www.podlettr.com/): It delivers AI-generated podcast summaries to your inbox weekly, saving you time and keeping you informed about your favorite shows.
 *   [Podtastic](https://podtastic.app/): Podtastic is a podcast player powered by Pod-telligence.
