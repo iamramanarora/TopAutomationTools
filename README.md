@@ -288,7 +288,7 @@ A curated list of tools for marketing, development, sales, and workflow automati
 *   [Page Optimizer Pro](https://www.pageoptimizer.pro/): A complete on-page SEO and content optimization tool suite designed to create, optimize, and maintain high-performing content for Google.
 *   [Pin Generator](https://pingenerator.com/): Generate Pinterest pins quickly for eCommerce, blogs, and affiliate marketing, with keyword tools and a content scheduler to optimize your reach.
 *   [Pinpointe](https://www.pinpointe.com/): Email marketing platform for power users, offering advanced automation, segmentation, and deliverability features.
-*   [Pipeyield](https://pipeyield.com/): Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.
+*   [Pipeyield](https://pipeyield.com/?utm_source=directory&utm_content=iamramanarora): Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.
 *   [Platformly](https://www.platformly.com/): It is a marketing automation platform designed to help you run, automate and scale your business with simple solutions.
 *   [Poptin](https://www.poptin.com/): It helps you create engaging website popups and forms to convert more visitors into customers, subscribers, and leads.
 *   [Prisync](https://prisync.com/): It offers competitor price tracking and dynamic pricing software to increase sales growth and profit margins for e-commerce.
