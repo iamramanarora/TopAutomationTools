@@ -58,6 +58,7 @@ A curated list of tools for marketing, development, sales, and workflow automati
 *   [Studyaura.app](https://www.studyaura.app): Turn PDFs into Viral Study Material.
 *   [TaxTip.ai](https://taxtip.ai/): Global Tax Intelligence Platform.
 *   [Tensorlake](https://www.tensorlake.ai/): AI Data Cloud transforming unstructured data into ingestion-ready formats for AI applications and serverless workflows.
+*   [Vidmoat](https://www.vidmoat.com): Hosted AI video editor: describe the edit in chat, review it on a real timeline and render MP4. Browser, Telegram and MCP.
 *   [Wallet Finder AI](https://www.walletfinder.ai/): Defi wallets and tokens analytics information.
 *   [Zolltarifnummer.com](https://www.zolltarifnummer.com/): Find and verify the right 11-digit German customs tariff number.
 
