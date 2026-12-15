@@ -281,6 +281,7 @@ A curated list of tools for marketing, development, sales, and workflow automati
 *   [Moz](https://moz.com/): It offers SEO software, tools, APIs, and data solutions to power digital marketing strategies and improve online visibility.
 *   [Murf AI](https://murf.ai/): AI voice generator and text to speech software with 200+ voices in 20+ languages for creating realistic AI voiceovers and audio products.
 *   [NiceJob](https://get.nicejob.com/): An all-in-one reputation marketing software that automates review generation, referrals, and social media content for local businesses.
+*   [Nolyn](https://www.nolyn.ai/ai-product-video-generator): Generates a product video from a reference clip and a product photo.
 *   [Odysys](https://www.odysys.com/): It provides website design, SEO, marketing services, and performance analytics for the hospitality industry to book more guests.
 *   [onmediamarket](https://www.onmediamarket.com/): Marketplace platform to connect clients with marketers and creators.
 *   [OpusClip](https://www.opus.pro/): An AI-powered video clipping and editing tool that repurposes long videos into viral short clips for social media.
