@@ -268,6 +268,7 @@ A curated list of tools for marketing, development, sales, and workflow automati
 *   [HubSpot](https://www.hubspot.com/): It's customer platform includes all the software you need to grow your business, now with AI-powered features.
 *   [Hunter](https://hunter.io/): An all-in-one email outreach platform to find and connect with professionals, offering tools for email finding, verification, and campaigns.
 *   [Iconosquare](https://www.iconosquare.com/): An all-in-one platform for social media managers with analytics, scheduling, listening, and collaboration tools.
+*   [Improvado AI Agent](https://improvado.io/products/ai-agent): Answers questions about connected marketing data, such as how campaign spend and conversions changed across ad platforms.
 *   [LLM SEO Monitor](https://llmseomonitor.com/): It helps you discover and track what ChatGPT, Google Gemini, and Claude recommend for SEO, ensuring AI search optimization.
 *   [Linkly](https://linklyhq.com/): A free custom URL shortener and link tracking platform with branded links, smart redirects, retargeting pixels, and QR codes.
 *   [Lumen5](https://lumen5.com/): An AI-powered video creation platform that enables users to easily create engaging video content from text in minutes.
