@@ -386,6 +386,7 @@ A curated list of tools for marketing, development, sales, and workflow automati
 *   [Ration](https://ration.mayutic.com/): AI-Powered Pantry & Meal Planning Platforms.
 *   [Raycast](https://www.raycast.com/): It is a blazingly fast, extensible launcher that lets you complete tasks, calculate, share common links and much more.
 *   [Receipt Mocker](https://receiptmocker.com/): Free purchase receipt generator tool.
+*   [ReMynd](https://remyndai.com/): macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support.
 *   [Reclaim](https://reclaim.ai/): An AI-powered calendar app that creates 40% more time for teams by auto-scheduling tasks, habits, meetings, and breaks.
 *   [Reverse Image Search Tools](https://chromewebstore.google.com/detail/reverse-image-search-tool/hccicgceahocikgncfihpmkjamfpacpg): Search the web using any image.
 *   [Rysa AI](https://www.rysa.ai): AI GTM Automation Agent.
