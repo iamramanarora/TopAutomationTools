@@ -463,6 +463,7 @@ A curated list of tools for marketing, development, sales, and workflow automati
 *   [Spark Hire](https://www.sparkhire.com/): It offers flexible hiring software with ATS, video interviews, behavioral assessment, and reference checks for people-powered organizations.
 *   [Synthflow AI](https://synthflow.ai/): Automate phone calls with AI voice agents. Create custom AI phone call agents effortlessly, no coding needed.
 *   [Tarn](https://tarn.co/): It delivers Agentic AI to Salesforce, powered by OpenAI, providing an AI agent to enhance Salesforce workflows.
+*   [traxy](https://traxy.ai/): AI GTM engine for B2B teams: find people who match your ideal customer profile and run LinkedIn and email outbound, with every message requiring your approval.
 
 ---
 
