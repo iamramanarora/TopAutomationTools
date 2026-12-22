@@ -491,6 +491,7 @@ A curated list of tools for marketing, development, sales, and workflow automati
 *   [Sendible](https://www.sendible.com/): An all-in-one social media management platform designed to help agencies, marketers, and brands scale their social media efforts.
 *   [SocialBu](https://socialbu.com/): A social media management and automation tool for scheduling, publishing, responding, analyzing, and collaborating.
 *   [SocialPilot](https://socialpilot.co): It is a social media scheduling and management tool for agencies and brands to grow their presence.
+*   [SpokesX](https://www.spokesx.com/): An AI spokesperson and short-form marketing video workspace with brand spaces, reusable AIGC actors, human pre-publish QA, and free browser video planning tools.
 *   [Tailwind](https://www.tailwindapp.com/): A Pinterest marketing tool with Pin scheduling, content creation, and bulk editing tools. Start with a free forever plan.
 *   [The Social Scheduler](https://thesocialscheduler.com/): AI Social Media Dashboard.
 *   [Tuku](https://tuku.co/): TikTok comment-to-DM automation for SEA creators & merchants.
