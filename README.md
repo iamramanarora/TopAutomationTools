@@ -83,6 +83,7 @@ A curated list of tools for marketing, development, sales, and workflow automati
 *   [Label Wizard](https://www.leftfootsoftware.com/products/label-wizard/): Design and print GS1 barcode/ QR code labels for Shopify products.
 *   [Locus](https://locus.sh/): AI-powered logistics platform for last-mile delivery & dispatch.
 *   [LowMedBill](https://lowmedbill.com/): LowMedBill uses AI to help individuals and families negotiate medical bills, aiming to reduce healthcare costs and simplify the billing process.
+*   [MetaViewer AP Automation](https://metaviewer.com/ap-automation): Eliminate manual AP work. Integrates seamlessly with Business Central.
 *   [MyndField](https://myndfield.ai/): World's First Decision Engine.
 *   [OctoStream](https://www.octostream.com/): IP Camera Streaming Service.
 *   [Packgine](https://packgine.ai/): Instant packaging analysis and environmental compliance reports.
