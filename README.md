@@ -34,6 +34,7 @@ A curated list of tools for marketing, development, sales, and workflow automati
 *   [Gixo Quill](https://gixo.ai/quill): AI SEO Content Writer With Cited Sources.
 *   [Gleam Audio](https://gleamaudio.com/): On-device AI cleanup, enhance, editor for voice and audio.
 *   [GrammarChecker](https://aigrammarchecker.io/): AI Grammar Checker instantly fixes writing errors.
+*   [Health Vietnam](https://healthvietnam.com/): Free Zero-PHI clinical reference with 60 medical calculators, 52 health quizzes, 134,700+ Vietnam healthcare facilities, 5 SKILL.md skills, and a zero-auth Remote MCP server (12 read-only tools).
 *   [HelloCounsel](https://www.hellocounsel.ai/): AI voice agents that answer calls and log every note in your CMS.
 *   [HeyBop.ai](https://heybop.ai/): Turn your song into an AI music video, cut to the beat.
 *   [Komment](https://www.komment.ai/): It automates software documentation with pipelines that plug into developer workflows, creating reliable docs with zero third-party reliance.
