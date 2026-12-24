@@ -227,6 +227,7 @@ A curated list of tools for marketing, development, sales, and workflow automati
 *   [ActiveCampaign](https://www.activecampaign.com/): AI-powered marketing automation for personalized customer experiences across email, SMS, WhatsApp, and more, with 900+ integrations.
 *   [Affonso](https://affonso.io/): An affiliate software for SaaS, enabling businesses to launch, manage, and scale profitable affiliate programs with ease.
 *   [Ahrefs](https://ahrefs.com/): An all-in-one SEO toolset to grow your search traffic, research your competitors, and dominate your niche.
+*   [Amarkos](https://amarkos.com/): Agentic SEO and GEO marketing software for businesses and agencies, with link building, AI search visibility tracking, and a white-label API.
 *   [AI One Pager Generator](https://venngage.com/ai-tools/one-pager-generator): AI-powered one-pager designs, fast and effortless.
 *   [AI Roadmap Generator](https://venngage.com/ai-tools/roadmap-generator): AI Roadmap Generator creates a visual, step-by-step roadmap instantly.
 *   [Ai Trillion](https://www.aitrillion.com/): An all-in-one Shopify marketing automation platform with email, SMS, loyalty, reviews, live chat, and workflow automation.
