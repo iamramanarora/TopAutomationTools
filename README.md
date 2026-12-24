@@ -475,6 +475,8 @@ A curated list of tools for marketing, development, sales, and workflow automati
 *   [Coso.ai](https://coso.ai/): An AI-powered social media co-pilot that automatically generates engaging content tailored to your brand and social trends.
 *   [Hootsuite](https://www.hootsuite.com/): A social media management tool for scheduling, content creation, analytics, and social listening all in one place.
 *   [Hypefury](https://hypefury.com/): Hypefury helps creators build an audience and monetize their socials with social media scheduling & automation tools.
+*   [PostEverywhere](https://posteverywhere.ai): Cross-platform social media scheduling and AI content publishing across X, LinkedIn, Instagram, TikTok, and YouTube.
+*   [CRM for Agents](https://crmforagents.ai): AI-assisted CRM for automating lead management, pipelines, and follow-up workflows.
 *   [Lempod](https://lempod.com/): AI-powered LinkedIn automation tool that helps users 10x user engagement on LinkedIn posts with automated likes and comments.
 *   [METRICOOL](https://metricool.com/): The ultimate social media management tool for scheduling, analyzing, and managing your digital content and online ads.
 *   [Missinglettr](https://missinglettr.com/): An all-in-one social marketing platform that automates content distribution and helps find influencers.
