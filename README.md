@@ -140,6 +140,7 @@ A curated list of tools for marketing, development, sales, and workflow automati
 *   [Rollout AI](https://rollout.site/): An AI-powered landing page and website builder designed to create high-performing websites with ease.
 *   [Runway](https://runwayml.com/): An applied AI research company building foundational AI models and tools for art, entertainment, and human creativity, including Gen-4.
 *   [Screenshots Pro](https://screenshots.pro/): An app store screenshot generator for iOS & Android, offering templates, device mockups, localization, and an API for automation.
+*   [Seele AI](https://www.seeles.ai/3d-generator): Turn a reference image into a textured 3D asset and adjust its materials before exporting to GLB or OBJ.
 *   [Snapdeck](https://www.snapdeck.app/): Figma plugin that generates slides from your designs using AI, enabling fast and customizable presentation creation.
 *   [eSelf](https://www.eself.ai/): Design lifelike AI avatars & video chatbots in 30+ languages to scale your business and boost engagement with innovative video tools.
 *   [Video Watermark Remover](https://videowatermarkremover.ai/): Remove video watermarks online for free.
