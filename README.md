@@ -424,6 +424,7 @@ A curated list of tools for marketing, development, sales, and workflow automati
 
 ### Sales & CRM
 
+*   [Airscale](https://airscale.io): B2B lead generation and data enrichment platform for building prospect lists, finding verified emails and phone numbers through waterfall enrichment, and researching leads with AI agents.
 *   [Amplemarket](https://www.amplemarket.com/): AI Sales Copilot boosts opportunity rates with intent signals, AI-driven research, and personalization for pipeline growth.
 *   [Apollo.io](https://www.apollo.io/): An AI sales platform with a B2B database, sales engagement, and AI assistants to help businesses find, engage, and convert leads.
 *   [Asendia AI](https://asendia.ai/job-seekers): AI-powered job preparation platform with mock interviews, personalized feedback, and smart job matching for career advancement.
