@@ -487,6 +487,7 @@ A curated list of tools for marketing, development, sales, and workflow automati
 *   [Postel](https://www.postel.app/): An AI-powered X (Twitter) tool for creators and businesses to create engaging content and grow their brand.
 *   [PostPeer](https://www.postpeer.dev/): Social media posting API for cross-platform posting and scheduling.
 *   [Postiz](https://postiz.com/): Postiz is an all-in-one social media management tool to streamline scheduling, analyze performance, and manage accounts in one place.
+*   [PostRoute](https://postroute.app/): Draft and schedule posts for X, LinkedIn personal profiles, and Bluesky from an AI agent, with a review queue for human approval.
 *   [Publer](https://publer.com/): It is a social media management tool with scheduling, analytics, collaboration, and automation tools for businesses and marketing teams.
 *   [RecurPost Pinterest Scheduler](https://recurpost.com/best-pinterest-scheduler/): It automates pin scheduling, offers AI content creation, and provides in-depth analytics for smart automation.
 *   [Sendible](https://www.sendible.com/): An all-in-one social media management platform designed to help agencies, marketers, and brands scale their social media efforts.
