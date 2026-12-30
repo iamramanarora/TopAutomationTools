@@ -219,6 +219,7 @@ A curated list of tools for marketing, development, sales, and workflow automati
 *   [Vibesuite](https://vibesuite.co/): It supercharges your AI coding workflow with instant notifications, sound alerts, and smart tab management for faster coding.
 *   [VizDiff](https://vizdiff.io/): It automates visual regression testing for Storybook components, integrating with GitHub Checks to prevent UI regressions before merging.
 *   [Xora](https://xora.sh/): Cloud FFmpeg API for media jobs
+*   [Zipline](https://zipline.fast/): Hosted Linux runners for GitHub Actions, billed by the millisecond, with free minutes every month.
 
 ---
 
