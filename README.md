@@ -447,6 +447,7 @@ A curated list of tools for marketing, development, sales, and workflow automati
 *   [Jobin.cloud](https://jobin.cloud/): AI & Automation tool designed to find and engage people for Recruiters, Marketers, and Business Owners.
 *   [Jobvite](https://www.jobvite.com/): AI-powered recruitment software to simplify complex hiring, enhance candidate experience, and boost efficiency for all team sizes.
 *   [Lavender](https://www.lavender.ai/): AI email coach that helps sales teams write better emails faster and get more positive replies in less time.
+*   [Leadsets](https://www.leadsets.ai/): B2B data API and MCP server for finding prospects, enriching contacts and companies, and verifying work emails.
 *   [Lemlist](https://www.lemlist.com/): AI-powered sales engagement platform that helps automate multichannel outreach and get more replies from leads.
 *   [Manatal](https://www.manatal.com/): AI recruitment software designed to source and hire candidates faster for HR teams, recruitment agencies, and headhunters.
 *   [MyInterview](https://www.myinterview.com/): It automates hiring with AI, streamlining screening, scheduling, and video interviews for efficient recruitment.
