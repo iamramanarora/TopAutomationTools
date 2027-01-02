@@ -129,6 +129,7 @@ A curated list of tools for marketing, development, sales, and workflow automati
 *   [Ecommerce Design](https://ecomm.design/): Curated gallery of 4,000+ ecommerce website designs for inspiration.
 *   [ForgePPT](https://forgeppt.com/): An AI-powered presentation generator that creates professional PowerPoint presentations in seconds, saving users hours of design work.
 *   [GenDesigns](https://gendesigns.ai/): AI Mobile App Design Generator.
+*   [GenPlenty](https://genplenty.com/): Turns still images into video clips using motion prompts and estimates credit usage before rendering.
 *   [GenPPT](https://genppt.com/): An AI-powered presentation generator that creates professional PowerPoint presentations in seconds, saving users time and effort.
 *   [Gixo Prism](https://gixo.ai/prism): AI Charts, Diagrams, And Infographics That Stay Data-Exact.
 *   [Kosmik](https://www.kosmik.app/): Create moodboards in seconds with AI.
